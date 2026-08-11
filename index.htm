@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PredictiveCare - Early Health Risk Detection</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+    <div class="logo">🩺 PredictiveCare</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#problem">Problem</a>
+        <a href="#assessment">Health Check</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#future">Future</a>
+    </nav>
+</header>
+
+
+<!-- ================= HOME ================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="tag">🏆 PREDICTIVE HEALTHCARE</p>
+
+        <h1>
+            Detect Health Risks
+            <span>Before They Become Emergencies</span>
+        </h1>
+
+        <p>
+            An AI-inspired preventive healthcare platform that analyzes
+            health, lifestyle and symptom patterns to provide early
+            warnings and preventive recommendations.
+        </p>
+
+        <div class="buttons">
+            <a href="#assessment" class="btn">Start Health Check</a>
+            <a href="#future" class="btn secondary">Future Innovation</a>
+        </div>
+
+    </div>
+
+
+    <div class="hero-card">
+
+        <div class="heart">❤</div>
+
+        <h2>Early Warning System</h2>
+
+        <p>
+            User Data → Risk Analysis → Warning → Recommendation
+        </p>
+
+        <div class="mini">
+            <b>Today</b>
+            <span>Manual health information</span>
+        </div>
+
+        <div class="mini">
+            <b>Future</b>
+            <span>Wearables + IoT + AI</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROBLEM ================= -->
+
+<section id="problem" class="section">
+
+    <div class="title">
+
+        <p class="tag">THE PROBLEM</p>
+
+        <h2>Why Early Detection Matters</h2>
+
+        <p>
+            Many people seek medical attention only after their condition
+            becomes serious. Changes in vital signs, sleep, activity,
+            symptoms and lifestyle may be ignored.
+        </p>
+
+    </div>
+
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Health Changes</h3>
+            <p>
+                Track important health and lifestyle information over time.
+            </p>
+        </div>
+
+
+        <div class="card">
+            <div class="icon">⚠️</div>
+            <h3>Risk Patterns</h3>
+            <p>
+                Identify combinations of factors that may require attention.
+            </p>
+        </div>
+
+
+        <div class="card">
+            <div class="icon">💡</div>
+            <h3>Early Warning</h3>
+            <p>
+                Provide understandable warnings before problems become severe.
+            </p>
+        </div>
+
+
+        <div class="card">
+            <div class="icon">👨‍⚕️</div>
+            <h3>Professional Care</h3>
+            <p>
+                Encourage users to consult healthcare professionals when
+                appropriate.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= HEALTH ASSESSMENT ================= -->
+
+<section id="assessment" class="section assessment">
+
+    <div class="title">
+
+        <p class="tag">STEP 1</p>
+
+        <h2>Personal Health Check</h2>
+
+        <p>
+            Enter your health and lifestyle information to calculate a
+            prototype risk score.
+        </p>
+
+    </div>
+
+
+    <form id="healthForm">
+
+        <div class="input-group">
+
+            <label>Name</label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Age</label>
+
+            <input
+                type="number"
+                id="age"
+                placeholder="Example: 21"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Resting Heart Rate (BPM)</label>
+
+            <input
+                type="number"
+                id="heartRate"
+                placeholder="Example: 75"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Systolic BP (mmHg)</label>
+
+            <input
+                type="number"
+                id="systolic"
+                placeholder="Example: 120"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Diastolic BP (mmHg)</label>
+
+            <input
+                type="number"
+                id="diastolic"
+                placeholder="Example: 80"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Average Sleep (hours)</label>
+
+            <input
+                type="number"
+                step="0.5"
+                id="sleep"
+                placeholder="Example: 7"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Daily Steps</label>
+
+            <input
+                type="number"
+                id="steps"
+                placeholder="Example: 6500"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Stress Level (1-10)</label>
+
+            <input
+                type="number"
+                min="1"
+                max="10"
+                id="stress"
+                placeholder="Example: 5"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Water Intake (Litres/day)</label>
+
+            <input
+                type="number"
+                step="0.1"
+                id="water"
+                placeholder="Example: 2"
+                required
+            >
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Smoking</label>
+
+            <select id="smoking">
+
+                <option value="no">No</option>
+
+                <option value="yes">Yes</option>
+
+            </select>
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label>Frequent Alcohol Use</label>
+
+            <select id="alcohol">
+
+                <option value="no">No</option>
+
+                <option value="yes">Yes</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- SYMPTOMS -->
+
+        <div class="full">
+
+            <label>Symptoms noticed recently</label>
+
+            <div class="symptoms">
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="symptom"
+                        value="fatigue"
+                    >
+                    Unusual Fatigue
+                </label>
+
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="symptom"
+                        value="breathlessness"
+                    >
+                    Breathlessness
+                </label>
+
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="symptom"
+                        value="dizziness"
+                    >
+                    Dizziness
+                </label>
+
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="symptom"
+                        value="headache"
+                    >
+                    Frequent Headache
+                </label>
+
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="symptom"
+                        value="sleep"
+                    >
+                    Sleep Disturbance
+                </label>
+
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="symptom"
+                        value="palpitations"
+                    >
+                    Palpitations
+                </label>
+
+            </div>
+
+        </div>
+
+
+        <div class="full">
+
+            <label>Additional Notes</label>
+
+            <textarea
+                id="notes"
+                placeholder="Enter any additional observations..."
+            ></textarea>
+
+        </div>
+
+
+        <button type="submit" class="analyze full">
+
+            🔍 Analyze Health Pattern
+
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- ================= RESULT ================= -->
+
+<section id="result" class="section result hidden">
+
+    <div class="title">
+
+        <p class="tag">STEP 2</p>
+
+        <h2>Your Health Risk Analysis</h2>
+
+    </div>
+
+
+    <div class="result-container">
+
+
+        <div class="score-card">
+
+            <div class="score-circle">
+
+                <span id="score">0</span>
+
+                <small>/100</small>
+
+            </div>
+
+
+            <h2 id="riskLevel">
+                Low Risk
+            </h2>
+
+
+            <p id="riskMessage"></p>
+
+            <small>
+                Prototype score only — not a medical diagnosis.
+            </small>
+
+        </div>
+
+
+        <div class="explanation">
+
+            <h3>
+                🔎 Factors Contributing to Risk
+            </h3>
+
+            <ul id="factors"></ul>
+
+
+            <h3>
+                💡 Preventive Recommendations
+            </h3>
+
+            <ul id="recommendations"></ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DASHBOARD ================= -->
+
+<section id="dashboard" class="section">
+
+    <div class="title">
+
+        <p class="tag">STEP 3</p>
+
+        <h2>Health History Dashboard</h2>
+
+        <p>
+            Previous assessments are stored locally in your browser.
+        </p>
+
+    </div>
+
+
+    <div class="statistics">
+
+        <div class="stat">
+            <span>Total Assessments</span>
+            <b id="totalChecks">0</b>
+        </div>
+
+
+        <div class="stat">
+            <span>Latest Score</span>
+            <b id="latestScore">-</b>
+        </div>
+
+
+        <div class="stat">
+            <span>Average Score</span>
+            <b id="averageScore">-</b>
+        </div>
+
+
+        <div class="stat">
+            <span>Latest Sleep</span>
+            <b id="latestSleep">-</b>
+        </div>
+
+    </div>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Date</th>
+                    <th>Name</th>
+                    <th>Score</th>
+                    <th>Risk Level</th>
+                    <th>Sleep</th>
+                    <th>Steps</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="historyBody">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <button id="clearHistory" class="clear">
+
+        Clear History
+
+    </button>
+
+</section>
+
+
+<!-- ================= FUTURE ================= -->
+
+<section id="future" class="future">
+
+    <div class="title">
+
+        <p class="tag">FUTURE INNOVATION</p>
+
+        <h2>From Manual Input to Continuous Healthcare</h2>
+
+    </div>
+
+
+    <div class="future-flow">
+
+        <div class="future-box">
+
+            <span>1</span>
+
+            <h3>⌚ Wearable / IoT</h3>
+
+            <p>
+                Smartwatch and IoT devices collect permitted health data.
+            </p>
+
+        </div>
+
+
+        <div class="arrow">↓</div>
+
+
+        <div class="future-box">
+
+            <span>2</span>
+
+            <h3>📡 Continuous Data</h3>
+
+            <p>
+                Health information can be collected continuously.
+            </p>
+
+        </div>
+
+
+        <div class="arrow">↓</div>
+
+
+        <div class="future-box">
+
+            <span>3</span>
+
+            <h3>🤖 AI Pattern Detection</h3>
+
+            <p>
+                AI models identify unusual patterns and changes.
+            </p>
+
+        </div>
+
+
+        <div class="arrow">↓</div>
+
+
+        <div class="future-box">
+
+            <span>4</span>
+
+            <h3>🚨 Early Warning</h3>
+
+            <p>
+                Users receive understandable alerts.
+            </p>
+
+        </div>
+
+
+        <div class="arrow">↓</div>
+
+
+        <div class="future-box">
+
+            <span>5</span>
+
+            <h3>👨‍⚕️ Care Network</h3>
+
+            <p>
+                User, caregiver and healthcare professional can be connected
+                with consent.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ARCHITECTURE ================= -->
+
+<section class="section">
+
+    <div class="title">
+
+        <p class="tag">PROJECT ARCHITECTURE</p>
+
+        <h2>How Our System Works</h2>
+
+    </div>
+
+
+    <div class="architecture">
+
+        <div>
+            <b>1. Input Layer</b>
+            <p>Health and lifestyle information</p>
+        </div>
+
+
+        <div>
+            <b>2. Analysis Layer</b>
+            <p>Risk scoring model</p>
+        </div>
+
+
+        <div>
+            <b>3. Explanation Layer</b>
+            <p>Risk contributing factors</p>
+        </div>
+
+
+        <div>
+            <b>4. Recommendation Layer</b>
+            <p>Preventive suggestions</p>
+        </div>
+
+
+        <div>
+            <b>5. History Layer</b>
+            <p>Health trend dashboard</p>
+        </div>
+
+    </div>
+
+
+    <div class="warning">
+
+        ⚕️ <b>Important:</b>
+
+        This is an educational hackathon prototype.
+        It does not diagnose diseases or replace a qualified healthcare
+        professional.
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>🩺 PredictiveCare</h3>
+
+    <p>
+        Detecting Health Risks Before They Become Emergencies
+    </p>
+
+    <p>
+        BCA Hackathon Project
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
